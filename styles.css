@@ -1,0 +1,292 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.container {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.4)),url(image.png);
+    height: 80vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    
+}
+
+
+
+.fail {
+    width: 180px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    cursor: pointer;
+    margin: 10px;
+}
+
+.submit-0 {
+    width: 180px;
+    height: 45px;
+    cursor: pointer;
+    background-color: transparent;
+    color: white;
+    border-radius: 30px;
+    border: 1px solid #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.submit-0:hover {
+    background-color: orangered;
+    border: none;
+    color: #fff;
+}
+
+
+.logo h2 {
+    color: white; 
+}
+
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+}
+
+
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+nav ul li {
+   padding: 20px;
+    font-size: 1rem;
+    font-family: Arial, sans-serif;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: whitesmoke;
+}
+
+nav ul li a:hover {
+    text-decoration: none;
+    color: orangered;
+}
+ 
+.main {
+    max-width: 600px;
+    margin: 60px auto;
+    text-align: center; 
+    
+}
+.main h1 {
+    font-size: 2.5rem;
+    font-family: Arial, sans-serif;
+    margin-bottom: 20px;
+}
+
+h1 span {
+    color: orangered;
+}
+
+
+.true {
+  display: inline-block;
+  padding: 6px 14px;
+  letter-spacing: 2px;
+  background: rgba(255, 255, 255, 0.08); 
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  backdrop-filter: blur(4px);
+}
+  
+
+.but-0 {
+    cursor: pointer;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+button {
+    width: 180px;
+    height: 45px;
+    outline: none;
+    border: none;
+    border-radius: 30px;
+    background-color: orangered;
+    color: white; 
+    cursor: pointer;
+    margin: 5px 5px;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-1 {
+    background: transparent;
+    color: #fafafa;
+    border-radius: 30px;
+    border: 1px solid #fff;
+    display: flex;
+    
+   
+}
+
+
+.btn:hover{
+    background-color: orangered;
+    border: none;
+    color: #fff;
+}
+
+p {
+  opacity: 0.6;  
+}
+
+button:hover{
+    border: 1px solid orangered;
+    border-radius: orangered;
+    background-color: white;
+    color: orangered; 
+    }
+
+
+
+    .deal {
+        height: 80vh;
+        width:100%;
+        margin-top: 20px;
+        margin-left: 50px;
+        background-color: whitesmoke;
+        display: inline-block;
+        justify-content: space-between;
+        align-items: space-between;
+    }
+
+   .deal .jumb {
+        padding-left: 35px;
+        margin-left: 10px;
+    }
+
+.jump .fail {
+    display: flex;
+    justify-content: space-between;
+    align-items: space-between;
+} 
+ 
+
+
+    .flex {
+        margin-top: 10px;
+    }
+
+    .deal .flex {
+        height: 350px;
+        width:250px;
+        display: inline-block;
+        justify-content: space-between;
+        align-items: space-between;
+        border: 1px solid orangered;
+        border-radius: 15px;
+        padding-left: 35px;
+        padding-top: 25px;
+        background-color: whitesmoke;
+        margin-right: 10px;
+        margin-top: 30px;
+       
+    }
+
+    .card {
+        width: 200px;
+        height: 300px;
+        display: inline-block;
+        justify-content: center;
+        align-items: center;
+        
+    }
+
+  
+    .card-img {
+        width: 200px;
+        height: 200px;
+        border-radius: 8px;
+
+    }
+    .user-info {
+         display: inline-block;
+         justify-content: center;
+         align-items: center;
+         border-radius: 15px;
+         
+         border: 1px solid rgba(255, 255, 255, 0.2);
+         backdrop-filter: blur(10px);
+    }
+
+ 
+    .deal{
+        height: 80vh;
+        width: 300%;
+        background: #ffffff;
+        padding: 20px;
+       
+    }
+
+.card h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.card p {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.submit-1 {
+    width: 180px;
+    height: 45px;
+    cursor: pointer;
+    background-color: white;
+    color: orangered;
+    border-radius: 30px;
+    border: 1px solid orangered;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.submit-1:hover {
+    background-color: orangered;
+    border: none;
+    color: #fff;
+}
+
+
+#deal{
+    
+   color: #CC5500;
+          
+        
+}
+#color{
+    color: orangered;  
+}  
+
+#deal
